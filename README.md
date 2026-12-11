@@ -46,7 +46,7 @@ git push
 - **Émilie Aris** - Co-fondatrice, experte agroalimentaire
 - **Arnaud Nouvion** - Co-fondateur, communication et affaires institutionnelles
 
-Contact : contact@frenchfood40.fr
+Contact : anouvion@frenchfood40.org
 
 ## Édition #1
 
